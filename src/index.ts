@@ -21,6 +21,14 @@ Usage:
   opponent --n <even> --index <i> --round <d>
 `.trim();
 
+/**
+ * Main entry:
+ * - "schedule": prints all pairings for a given round using sampleParticipants
+ * - "max-rounds": prints n-1 for an even n
+ * - "remaining": prints remaining unique pairs after D rounds
+ * - "opponent": prints opponent for player i in round d (names if n matches sample size)
+ */
+
 (async () => {
   const [, , command] = process.argv;
   try {
